@@ -1,0 +1,29 @@
+main {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+.timer {
+  display: flex;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.board_row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+.board_block {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 60px;
+  /* background-color: #ddd; */
+  border: 3px solid #ded6da;
+}

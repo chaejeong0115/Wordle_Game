@@ -1,0 +1,17 @@
+header {
+  /* width: 100vw; */
+  height: 100px;
+  /* background-color: pink; */
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+}
+#title {
+}
+
+.title_menu {
+}
+img {
+  height: 50px;
+  width: 50px;
+}

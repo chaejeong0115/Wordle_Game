@@ -1,0 +1,35 @@
+footer {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+.keyboard_row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3px;
+}
+.keyboard_block {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 60px;
+  border-radius: 10px;
+  background-color: #bbb;
+  font-weight: 800;
+}
+
+.special_block {
+  width: 70px;
+}
+
+.keyboard_block img {
+  width: 30px;
+  height: 30px;
+}
